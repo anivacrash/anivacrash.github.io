@@ -1,4 +1,4 @@
-# CaptureCut.github.io
+# anivacrash.github.io
 
 Personal engineering website.
 
